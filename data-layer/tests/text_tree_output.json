@@ -1,0 +1,216 @@
+{
+  "id": "Root",
+  "topic": "vulnerabilities | suspicious | networks",
+  "split_column": "Topic Cluster",
+  "is_leaf": false,
+  "children": {
+    "vulnerabilities | suspicious | constantly": {
+      "id": "Root_C0",
+      "topic": "vulnerabilities | suspicious | constantly",
+      "split_column": "Topic Cluster",
+      "is_leaf": false,
+      "children": {
+        "companies | applications | allows": {
+          "id": "Root_C0_C0",
+          "topic": "companies | applications | allows",
+          "split_column": "Topic Cluster",
+          "is_leaf": false,
+          "children": {
+            "transactions | technology | ledger": {
+              "id": "Root_C0_C0_C0",
+              "topic": "transactions | technology | ledger",
+              "is_leaf": true,
+              "chunk_count": 42
+            },
+            "companies | applications | allows": {
+              "id": "Root_C0_C0_C1",
+              "topic": "companies | applications | allows",
+              "is_leaf": true,
+              "chunk_count": 51
+            },
+            "vulnerabilities | suspicious | constantly": {
+              "id": "Root_C0_C0_C2",
+              "topic": "vulnerabilities | suspicious | constantly",
+              "is_leaf": true,
+              "chunk_count": 60
+            }
+          }
+        },
+        "transforming | process | intelligence": {
+          "id": "Root_C0_C1",
+          "topic": "transforming | process | intelligence",
+          "split_column": "Topic Cluster",
+          "is_leaf": false,
+          "children": {
+            "quantum | relies | qubits": {
+              "id": "Root_C0_C1_C0",
+              "topic": "quantum | relies | qubits",
+              "is_leaf": true,
+              "chunk_count": 69
+            },
+            "companies | applications | allows": {
+              "id": "Root_C0_C1_C1",
+              "topic": "companies | applications | allows",
+              "is_leaf": true,
+              "chunk_count": 47
+            },
+            "transforming | process | intelligence": {
+              "id": "Root_C0_C1_C2",
+              "topic": "transforming | process | intelligence",
+              "is_leaf": true,
+              "chunk_count": 58
+            }
+          }
+        },
+        "vulnerabilities | suspicious | constantly": {
+          "id": "Root_C0_C2",
+          "topic": "vulnerabilities | suspicious | constantly",
+          "split_column": "Topic Cluster",
+          "is_leaf": false,
+          "children": {
+            "companies | applications | allows": {
+              "id": "Root_C0_C2_C0",
+              "topic": "companies | applications | allows",
+              "is_leaf": true,
+              "chunk_count": 84
+            },
+            "transforming | process | intelligence": {
+              "id": "Root_C0_C2_C1",
+              "topic": "transforming | process | intelligence",
+              "is_leaf": true,
+              "chunk_count": 73
+            },
+            "vulnerabilities | suspicious | constantly": {
+              "id": "Root_C0_C2_C2",
+              "topic": "vulnerabilities | suspicious | constantly",
+              "is_leaf": true,
+              "chunk_count": 88
+            }
+          }
+        }
+      }
+    },
+    "supernovas | end | massive": {
+      "id": "Root_C1",
+      "topic": "supernovas | end | massive",
+      "split_column": "Topic Cluster",
+      "is_leaf": false,
+      "children": {
+        "supernovas | end | massive": {
+          "id": "Root_C1_C0",
+          "topic": "supernovas | end | massive",
+          "split_column": "Topic Cluster",
+          "is_leaf": false,
+          "children": {
+            "vast | galaxies | billions": {
+              "id": "Root_C1_C0_C0",
+              "topic": "vast | galaxies | billions",
+              "is_leaf": true,
+              "chunk_count": 58
+            },
+            "supernovas | end | massive": {
+              "id": "Root_C1_C0_C1",
+              "topic": "supernovas | end | massive",
+              "is_leaf": true,
+              "chunk_count": 75
+            },
+            "supernovas | life | pull": {
+              "id": "Root_C1_C0_C2",
+              "topic": "supernovas | life | pull",
+              "is_leaf": true,
+              "chunk_count": 57
+            }
+          }
+        },
+        "water | liquid | mars": {
+          "id": "Root_C1_C1",
+          "topic": "water | liquid | mars",
+          "split_column": "Topic Cluster",
+          "is_leaf": false,
+          "children": {
+            "black | escape | light": {
+              "id": "Root_C1_C1_C0",
+              "topic": "black | escape | light",
+              "is_leaf": true,
+              "chunk_count": 95
+            },
+            "water | liquid | mars": {
+              "id": "Root_C1_C1_C1",
+              "topic": "water | liquid | mars",
+              "is_leaf": true,
+              "chunk_count": 66
+            },
+            "vast | galaxies | billions": {
+              "id": "Root_C1_C1_C2",
+              "topic": "vast | galaxies | billions",
+              "is_leaf": true,
+              "chunk_count": 53
+            }
+          }
+        },
+        "zero | years | train": {
+          "id": "Root_C1_C2",
+          "topic": "zero | years | train",
+          "split_column": "Topic Cluster",
+          "is_leaf": false,
+          "children": {
+            "zero | years | train": {
+              "id": "Root_C1_C2_C2",
+              "topic": "zero | years | train",
+              "is_leaf": true,
+              "chunk_count": 50
+            }
+          }
+        }
+      }
+    },
+    "necessary | living | instructions": {
+      "id": "Root_C2",
+      "topic": "necessary | living | instructions",
+      "split_column": "Topic Cluster",
+      "is_leaf": false,
+      "children": {
+        "selection | modern | natural": {
+          "id": "Root_C2_C1",
+          "topic": "selection | modern | natural",
+          "split_column": "Topic Cluster",
+          "is_leaf": false,
+          "children": {
+            "uses | human | pathogens": {
+              "id": "Root_C2_C1_C2",
+              "topic": "uses | human | pathogens",
+              "is_leaf": true,
+              "chunk_count": 67
+            },
+            "tissue | essential | mitosis": {
+              "id": "Root_C2_C1_C1",
+              "topic": "tissue | essential | mitosis",
+              "is_leaf": true,
+              "chunk_count": 54
+            }
+          }
+        },
+        "necessary | living | instructions": {
+          "id": "Root_C2_C2",
+          "topic": "necessary | living | instructions",
+          "split_column": "Topic Cluster",
+          "is_leaf": false,
+          "children": {
+            "uses | human | pathogens": {
+              "id": "Root_C2_C2_C1",
+              "topic": "uses | human | pathogens",
+              "is_leaf": true,
+              "chunk_count": 86
+            },
+            "necessary | living | instructions": {
+              "id": "Root_C2_C2_C2",
+              "topic": "necessary | living | instructions",
+              "is_leaf": true,
+              "chunk_count": 72
+            }
+          }
+        }
+      }
+    }
+  }
+}

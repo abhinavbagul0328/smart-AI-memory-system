@@ -1,0 +1,1948 @@
+{
+  "id": "root",
+  "path": {},
+  "split_column": "placement_status",
+  "is_leaf": false,
+  "children": {
+    "Placed": {
+      "id": "Placed",
+      "path": {
+        "placement_status": "Placed"
+      },
+      "split_column": "gender",
+      "is_leaf": false,
+      "children": {
+        "Male": {
+          "id": "Placed_Male",
+          "path": {
+            "placement_status": "Placed",
+            "gender": "Male"
+          },
+          "split_column": "backlog_history",
+          "is_leaf": false,
+          "children": {
+            "3": {
+              "id": "Placed_Male_3",
+              "path": {
+                "placement_status": "Placed",
+                "gender": "Male",
+                "backlog_history": "3"
+              },
+              "split_column": "college_tier",
+              "is_leaf": false,
+              "children": {
+                "2": {
+                  "id": "Placed_Male_3_2",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Male",
+                    "backlog_history": "3",
+                    "college_tier": "2"
+                  },
+                  "split_column": "work_mode",
+                  "is_leaf": false,
+                  "children": {
+                    "Remote": {
+                      "id": "Placed_Male_3_2_Remote",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "3",
+                        "college_tier": "2",
+                        "work_mode": "Remote"
+                      },
+                      "is_leaf": true,
+                      "row_count": 84
+                    },
+                    "Hybrid": {
+                      "id": "Placed_Male_3_2_Hybrid",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "3",
+                        "college_tier": "2",
+                        "work_mode": "Hybrid"
+                      },
+                      "is_leaf": true,
+                      "row_count": 104
+                    },
+                    "Onsite": {
+                      "id": "Placed_Male_3_2_Onsite",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "3",
+                        "college_tier": "2",
+                        "work_mode": "Onsite"
+                      },
+                      "is_leaf": true,
+                      "row_count": 54
+                    }
+                  }
+                },
+                "3": {
+                  "id": "Placed_Male_3_3",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Male",
+                    "backlog_history": "3",
+                    "college_tier": "3"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "3": {
+                      "id": "Placed_Male_3_3_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "3",
+                        "college_tier": "3",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 110
+                    },
+                    "2": {
+                      "id": "Placed_Male_3_3_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "3",
+                        "college_tier": "3",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 131
+                    },
+                    "1": {
+                      "id": "Placed_Male_3_3_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "3",
+                        "college_tier": "3",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 72
+                    }
+                  }
+                },
+                "1": {
+                  "id": "Placed_Male_3_1",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Male",
+                    "backlog_history": "3",
+                    "college_tier": "1"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "3": {
+                      "id": "Placed_Male_3_1_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "3",
+                        "college_tier": "1",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 28
+                    },
+                    "2": {
+                      "id": "Placed_Male_3_1_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "3",
+                        "college_tier": "1",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 33
+                    },
+                    "1": {
+                      "id": "Placed_Male_3_1_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "3",
+                        "college_tier": "1",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 14
+                    }
+                  }
+                }
+              }
+            },
+            "0": {
+              "id": "Placed_Male_0",
+              "path": {
+                "placement_status": "Placed",
+                "gender": "Male",
+                "backlog_history": "0"
+              },
+              "split_column": "college_tier",
+              "is_leaf": false,
+              "children": {
+                "3": {
+                  "id": "Placed_Male_0_3",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Male",
+                    "backlog_history": "0",
+                    "college_tier": "3"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "2": {
+                      "id": "Placed_Male_0_3_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "0",
+                        "college_tier": "3",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 2145
+                    },
+                    "3": {
+                      "id": "Placed_Male_0_3_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "0",
+                        "college_tier": "3",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 1867
+                    },
+                    "1": {
+                      "id": "Placed_Male_0_3_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "0",
+                        "college_tier": "3",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 1385
+                    }
+                  }
+                },
+                "2": {
+                  "id": "Placed_Male_0_2",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Male",
+                    "backlog_history": "0",
+                    "college_tier": "2"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "2": {
+                      "id": "Placed_Male_0_2_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "0",
+                        "college_tier": "2",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 1417
+                    },
+                    "3": {
+                      "id": "Placed_Male_0_2_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "0",
+                        "college_tier": "2",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 1331
+                    },
+                    "1": {
+                      "id": "Placed_Male_0_2_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "0",
+                        "college_tier": "2",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 948
+                    }
+                  }
+                },
+                "1": {
+                  "id": "Placed_Male_0_1",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Male",
+                    "backlog_history": "0",
+                    "college_tier": "1"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "3": {
+                      "id": "Placed_Male_0_1_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "0",
+                        "college_tier": "1",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 558
+                    },
+                    "2": {
+                      "id": "Placed_Male_0_1_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "0",
+                        "college_tier": "1",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 636
+                    },
+                    "1": {
+                      "id": "Placed_Male_0_1_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "0",
+                        "college_tier": "1",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 393
+                    }
+                  }
+                }
+              }
+            },
+            "2": {
+              "id": "Placed_Male_2",
+              "path": {
+                "placement_status": "Placed",
+                "gender": "Male",
+                "backlog_history": "2"
+              },
+              "split_column": "college_tier",
+              "is_leaf": false,
+              "children": {
+                "3": {
+                  "id": "Placed_Male_2_3",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Male",
+                    "backlog_history": "2",
+                    "college_tier": "3"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "1": {
+                      "id": "Placed_Male_2_3_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "2",
+                        "college_tier": "3",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 140
+                    },
+                    "3": {
+                      "id": "Placed_Male_2_3_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "2",
+                        "college_tier": "3",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 239
+                    },
+                    "2": {
+                      "id": "Placed_Male_2_3_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "2",
+                        "college_tier": "3",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 274
+                    }
+                  }
+                },
+                "2": {
+                  "id": "Placed_Male_2_2",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Male",
+                    "backlog_history": "2",
+                    "college_tier": "2"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "2": {
+                      "id": "Placed_Male_2_2_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "2",
+                        "college_tier": "2",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 185
+                    },
+                    "1": {
+                      "id": "Placed_Male_2_2_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "2",
+                        "college_tier": "2",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 106
+                    },
+                    "3": {
+                      "id": "Placed_Male_2_2_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "2",
+                        "college_tier": "2",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 147
+                    }
+                  }
+                },
+                "1": {
+                  "id": "Placed_Male_2_1",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Male",
+                    "backlog_history": "2",
+                    "college_tier": "1"
+                  },
+                  "split_column": "work_mode",
+                  "is_leaf": false,
+                  "children": {
+                    "Onsite": {
+                      "id": "Placed_Male_2_1_Onsite",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "2",
+                        "college_tier": "1",
+                        "work_mode": "Onsite"
+                      },
+                      "is_leaf": true,
+                      "row_count": 69
+                    },
+                    "Remote": {
+                      "id": "Placed_Male_2_1_Remote",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "2",
+                        "college_tier": "1",
+                        "work_mode": "Remote"
+                      },
+                      "is_leaf": true,
+                      "row_count": 85
+                    },
+                    "Hybrid": {
+                      "id": "Placed_Male_2_1_Hybrid",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "2",
+                        "college_tier": "1",
+                        "work_mode": "Hybrid"
+                      },
+                      "is_leaf": true,
+                      "row_count": 60
+                    }
+                  }
+                }
+              }
+            },
+            "1": {
+              "id": "Placed_Male_1",
+              "path": {
+                "placement_status": "Placed",
+                "gender": "Male",
+                "backlog_history": "1"
+              },
+              "split_column": "college_tier",
+              "is_leaf": false,
+              "children": {
+                "3": {
+                  "id": "Placed_Male_1_3",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Male",
+                    "backlog_history": "1",
+                    "college_tier": "3"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "3": {
+                      "id": "Placed_Male_1_3_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "1",
+                        "college_tier": "3",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 487
+                    },
+                    "2": {
+                      "id": "Placed_Male_1_3_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "1",
+                        "college_tier": "3",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 558
+                    },
+                    "1": {
+                      "id": "Placed_Male_1_3_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "1",
+                        "college_tier": "3",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 300
+                    }
+                  }
+                },
+                "1": {
+                  "id": "Placed_Male_1_1",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Male",
+                    "backlog_history": "1",
+                    "college_tier": "1"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "2": {
+                      "id": "Placed_Male_1_1_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "1",
+                        "college_tier": "1",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 169
+                    },
+                    "1": {
+                      "id": "Placed_Male_1_1_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "1",
+                        "college_tier": "1",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 97
+                    },
+                    "3": {
+                      "id": "Placed_Male_1_1_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "1",
+                        "college_tier": "1",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 161
+                    }
+                  }
+                },
+                "2": {
+                  "id": "Placed_Male_1_2",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Male",
+                    "backlog_history": "1",
+                    "college_tier": "2"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "2": {
+                      "id": "Placed_Male_1_2_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "1",
+                        "college_tier": "2",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 367
+                    },
+                    "3": {
+                      "id": "Placed_Male_1_2_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "1",
+                        "college_tier": "2",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 339
+                    },
+                    "1": {
+                      "id": "Placed_Male_1_2_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Male",
+                        "backlog_history": "1",
+                        "college_tier": "2",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 222
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "Female": {
+          "id": "Placed_Female",
+          "path": {
+            "placement_status": "Placed",
+            "gender": "Female"
+          },
+          "split_column": "backlog_history",
+          "is_leaf": false,
+          "children": {
+            "0": {
+              "id": "Placed_Female_0",
+              "path": {
+                "placement_status": "Placed",
+                "gender": "Female",
+                "backlog_history": "0"
+              },
+              "split_column": "college_tier",
+              "is_leaf": false,
+              "children": {
+                "2": {
+                  "id": "Placed_Female_0_2",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Female",
+                    "backlog_history": "0",
+                    "college_tier": "2"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "3": {
+                      "id": "Placed_Female_0_2_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "0",
+                        "college_tier": "2",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 752
+                    },
+                    "2": {
+                      "id": "Placed_Female_0_2_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "0",
+                        "college_tier": "2",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 857
+                    },
+                    "1": {
+                      "id": "Placed_Female_0_2_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "0",
+                        "college_tier": "2",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 507
+                    }
+                  }
+                },
+                "3": {
+                  "id": "Placed_Female_0_3",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Female",
+                    "backlog_history": "0",
+                    "college_tier": "3"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "3": {
+                      "id": "Placed_Female_0_3_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "0",
+                        "college_tier": "3",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 1060
+                    },
+                    "2": {
+                      "id": "Placed_Female_0_3_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "0",
+                        "college_tier": "3",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 1240
+                    },
+                    "1": {
+                      "id": "Placed_Female_0_3_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "0",
+                        "college_tier": "3",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 772
+                    }
+                  }
+                },
+                "1": {
+                  "id": "Placed_Female_0_1",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Female",
+                    "backlog_history": "0",
+                    "college_tier": "1"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "3": {
+                      "id": "Placed_Female_0_1_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "0",
+                        "college_tier": "1",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 318
+                    },
+                    "2": {
+                      "id": "Placed_Female_0_1_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "0",
+                        "college_tier": "1",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 340
+                    },
+                    "1": {
+                      "id": "Placed_Female_0_1_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "0",
+                        "college_tier": "1",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 247
+                    }
+                  }
+                }
+              }
+            },
+            "3": {
+              "id": "Placed_Female_3",
+              "path": {
+                "placement_status": "Placed",
+                "gender": "Female",
+                "backlog_history": "3"
+              },
+              "split_column": "college_tier",
+              "is_leaf": false,
+              "children": {
+                "3": {
+                  "id": "Placed_Female_3_3",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Female",
+                    "backlog_history": "3",
+                    "college_tier": "3"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "2": {
+                      "id": "Placed_Female_3_3_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "3",
+                        "college_tier": "3",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 66
+                    },
+                    "3": {
+                      "id": "Placed_Female_3_3_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "3",
+                        "college_tier": "3",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 44
+                    },
+                    "1": {
+                      "id": "Placed_Female_3_3_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "3",
+                        "college_tier": "3",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 31
+                    }
+                  }
+                },
+                "2": {
+                  "id": "Placed_Female_3_2",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Female",
+                    "backlog_history": "3",
+                    "college_tier": "2"
+                  },
+                  "split_column": "offer_count",
+                  "is_leaf": false,
+                  "children": {
+                    "2": {
+                      "id": "Placed_Female_3_2_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "3",
+                        "college_tier": "2",
+                        "offer_count": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 45
+                    },
+                    "3": {
+                      "id": "Placed_Female_3_2_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "3",
+                        "college_tier": "2",
+                        "offer_count": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 35
+                    },
+                    "1": {
+                      "id": "Placed_Female_3_2_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "3",
+                        "college_tier": "2",
+                        "offer_count": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 51
+                    }
+                  }
+                },
+                "1": {
+                  "id": "Placed_Female_3_1",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Female",
+                    "backlog_history": "3",
+                    "college_tier": "1"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "3": {
+                      "id": "Placed_Female_3_1_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "3",
+                        "college_tier": "1",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 23
+                    },
+                    "1": {
+                      "id": "Placed_Female_3_1_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "3",
+                        "college_tier": "1",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 15
+                    },
+                    "2": {
+                      "id": "Placed_Female_3_1_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "3",
+                        "college_tier": "1",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 17
+                    }
+                  }
+                }
+              }
+            },
+            "1": {
+              "id": "Placed_Female_1",
+              "path": {
+                "placement_status": "Placed",
+                "gender": "Female",
+                "backlog_history": "1"
+              },
+              "split_column": "college_tier",
+              "is_leaf": false,
+              "children": {
+                "1": {
+                  "id": "Placed_Female_1_1",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Female",
+                    "backlog_history": "1",
+                    "college_tier": "1"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "1": {
+                      "id": "Placed_Female_1_1_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "1",
+                        "college_tier": "1",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 67
+                    },
+                    "2": {
+                      "id": "Placed_Female_1_1_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "1",
+                        "college_tier": "1",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 102
+                    },
+                    "3": {
+                      "id": "Placed_Female_1_1_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "1",
+                        "college_tier": "1",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 77
+                    }
+                  }
+                },
+                "2": {
+                  "id": "Placed_Female_1_2",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Female",
+                    "backlog_history": "1",
+                    "college_tier": "2"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "2": {
+                      "id": "Placed_Female_1_2_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "1",
+                        "college_tier": "2",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 244
+                    },
+                    "1": {
+                      "id": "Placed_Female_1_2_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "1",
+                        "college_tier": "2",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 131
+                    },
+                    "3": {
+                      "id": "Placed_Female_1_2_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "1",
+                        "college_tier": "2",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 180
+                    }
+                  }
+                },
+                "3": {
+                  "id": "Placed_Female_1_3",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Female",
+                    "backlog_history": "1",
+                    "college_tier": "3"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "2": {
+                      "id": "Placed_Female_1_3_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "1",
+                        "college_tier": "3",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 315
+                    },
+                    "3": {
+                      "id": "Placed_Female_1_3_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "1",
+                        "college_tier": "3",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 281
+                    },
+                    "1": {
+                      "id": "Placed_Female_1_3_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "1",
+                        "college_tier": "3",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 192
+                    }
+                  }
+                }
+              }
+            },
+            "2": {
+              "id": "Placed_Female_2",
+              "path": {
+                "placement_status": "Placed",
+                "gender": "Female",
+                "backlog_history": "2"
+              },
+              "split_column": "college_tier",
+              "is_leaf": false,
+              "children": {
+                "1": {
+                  "id": "Placed_Female_2_1",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Female",
+                    "backlog_history": "2",
+                    "college_tier": "1"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "1": {
+                      "id": "Placed_Female_2_1_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "2",
+                        "college_tier": "1",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 26
+                    },
+                    "2": {
+                      "id": "Placed_Female_2_1_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "2",
+                        "college_tier": "1",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 52
+                    },
+                    "3": {
+                      "id": "Placed_Female_2_1_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "2",
+                        "college_tier": "1",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 36
+                    }
+                  }
+                },
+                "3": {
+                  "id": "Placed_Female_2_3",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Female",
+                    "backlog_history": "2",
+                    "college_tier": "3"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "3": {
+                      "id": "Placed_Female_2_3_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "2",
+                        "college_tier": "3",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 135
+                    },
+                    "1": {
+                      "id": "Placed_Female_2_3_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "2",
+                        "college_tier": "3",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 77
+                    },
+                    "2": {
+                      "id": "Placed_Female_2_3_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "2",
+                        "college_tier": "3",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 146
+                    }
+                  }
+                },
+                "2": {
+                  "id": "Placed_Female_2_2",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Female",
+                    "backlog_history": "2",
+                    "college_tier": "2"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "1": {
+                      "id": "Placed_Female_2_2_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "2",
+                        "college_tier": "2",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 59
+                    },
+                    "2": {
+                      "id": "Placed_Female_2_2_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "2",
+                        "college_tier": "2",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 107
+                    },
+                    "3": {
+                      "id": "Placed_Female_2_2_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Female",
+                        "backlog_history": "2",
+                        "college_tier": "2",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 97
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "Other": {
+          "id": "Placed_Other",
+          "path": {
+            "placement_status": "Placed",
+            "gender": "Other"
+          },
+          "split_column": "backlog_history",
+          "is_leaf": false,
+          "children": {
+            "2": {
+              "id": "Placed_Other_2",
+              "path": {
+                "placement_status": "Placed",
+                "gender": "Other",
+                "backlog_history": "2"
+              },
+              "split_column": "college_tier",
+              "is_leaf": false,
+              "children": {
+                "2": {
+                  "id": "Placed_Other_2_2",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Other",
+                    "backlog_history": "2",
+                    "college_tier": "2"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "3": {
+                      "id": "Placed_Other_2_2_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "2",
+                        "college_tier": "2",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 7
+                    },
+                    "1": {
+                      "id": "Placed_Other_2_2_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "2",
+                        "college_tier": "2",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 3
+                    },
+                    "2": {
+                      "id": "Placed_Other_2_2_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "2",
+                        "college_tier": "2",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 8
+                    }
+                  }
+                },
+                "3": {
+                  "id": "Placed_Other_2_3",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Other",
+                    "backlog_history": "2",
+                    "college_tier": "3"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "1": {
+                      "id": "Placed_Other_2_3_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "2",
+                        "college_tier": "3",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 11
+                    },
+                    "3": {
+                      "id": "Placed_Other_2_3_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "2",
+                        "college_tier": "3",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 7
+                    },
+                    "2": {
+                      "id": "Placed_Other_2_3_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "2",
+                        "college_tier": "3",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 4
+                    }
+                  }
+                },
+                "1": {
+                  "id": "Placed_Other_2_1",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Other",
+                    "backlog_history": "2",
+                    "college_tier": "1"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "3": {
+                      "id": "Placed_Other_2_1_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "2",
+                        "college_tier": "1",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 1
+                    },
+                    "2": {
+                      "id": "Placed_Other_2_1_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "2",
+                        "college_tier": "1",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 5
+                    }
+                  }
+                }
+              }
+            },
+            "0": {
+              "id": "Placed_Other_0",
+              "path": {
+                "placement_status": "Placed",
+                "gender": "Other",
+                "backlog_history": "0"
+              },
+              "split_column": "college_tier",
+              "is_leaf": false,
+              "children": {
+                "3": {
+                  "id": "Placed_Other_0_3",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Other",
+                    "backlog_history": "0",
+                    "college_tier": "3"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "2": {
+                      "id": "Placed_Other_0_3_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "0",
+                        "college_tier": "3",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 58
+                    },
+                    "3": {
+                      "id": "Placed_Other_0_3_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "0",
+                        "college_tier": "3",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 80
+                    },
+                    "1": {
+                      "id": "Placed_Other_0_3_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "0",
+                        "college_tier": "3",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 46
+                    }
+                  }
+                },
+                "2": {
+                  "id": "Placed_Other_0_2",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Other",
+                    "backlog_history": "0",
+                    "college_tier": "2"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "3": {
+                      "id": "Placed_Other_0_2_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "0",
+                        "college_tier": "2",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 44
+                    },
+                    "1": {
+                      "id": "Placed_Other_0_2_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "0",
+                        "college_tier": "2",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 27
+                    },
+                    "2": {
+                      "id": "Placed_Other_0_2_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "0",
+                        "college_tier": "2",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 52
+                    }
+                  }
+                },
+                "1": {
+                  "id": "Placed_Other_0_1",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Other",
+                    "backlog_history": "0",
+                    "college_tier": "1"
+                  },
+                  "split_column": "work_mode",
+                  "is_leaf": false,
+                  "children": {
+                    "Onsite": {
+                      "id": "Placed_Other_0_1_Onsite",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "0",
+                        "college_tier": "1",
+                        "work_mode": "Onsite"
+                      },
+                      "is_leaf": true,
+                      "row_count": 26
+                    },
+                    "Hybrid": {
+                      "id": "Placed_Other_0_1_Hybrid",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "0",
+                        "college_tier": "1",
+                        "work_mode": "Hybrid"
+                      },
+                      "is_leaf": true,
+                      "row_count": 18
+                    },
+                    "Remote": {
+                      "id": "Placed_Other_0_1_Remote",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "0",
+                        "college_tier": "1",
+                        "work_mode": "Remote"
+                      },
+                      "is_leaf": true,
+                      "row_count": 19
+                    }
+                  }
+                }
+              }
+            },
+            "1": {
+              "id": "Placed_Other_1",
+              "path": {
+                "placement_status": "Placed",
+                "gender": "Other",
+                "backlog_history": "1"
+              },
+              "split_column": "college_tier",
+              "is_leaf": false,
+              "children": {
+                "2": {
+                  "id": "Placed_Other_1_2",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Other",
+                    "backlog_history": "1",
+                    "college_tier": "2"
+                  },
+                  "split_column": "city_tier",
+                  "is_leaf": false,
+                  "children": {
+                    "3": {
+                      "id": "Placed_Other_1_2_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "1",
+                        "college_tier": "2",
+                        "city_tier": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 14
+                    },
+                    "2": {
+                      "id": "Placed_Other_1_2_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "1",
+                        "college_tier": "2",
+                        "city_tier": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 19
+                    },
+                    "1": {
+                      "id": "Placed_Other_1_2_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "1",
+                        "college_tier": "2",
+                        "city_tier": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 10
+                    }
+                  }
+                },
+                "1": {
+                  "id": "Placed_Other_1_1",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Other",
+                    "backlog_history": "1",
+                    "college_tier": "1"
+                  },
+                  "split_column": "resume_score",
+                  "is_leaf": false,
+                  "children": {
+                    "94": {
+                      "id": "Placed_Other_1_1_94",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "1",
+                        "college_tier": "1",
+                        "resume_score": "94"
+                      },
+                      "is_leaf": true,
+                      "row_count": 2
+                    },
+                    "100": {
+                      "id": "Placed_Other_1_1_100",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "1",
+                        "college_tier": "1",
+                        "resume_score": "100"
+                      },
+                      "is_leaf": true,
+                      "row_count": 10
+                    },
+                    "76": {
+                      "id": "Placed_Other_1_1_76",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "1",
+                        "college_tier": "1",
+                        "resume_score": "76"
+                      },
+                      "is_leaf": true,
+                      "row_count": 2
+                    },
+                    "81": {
+                      "id": "Placed_Other_1_1_81",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "1",
+                        "college_tier": "1",
+                        "resume_score": "81"
+                      },
+                      "is_leaf": true,
+                      "row_count": 2
+                    },
+                    "95": {
+                      "id": "Placed_Other_1_1_95",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "1",
+                        "college_tier": "1",
+                        "resume_score": "95"
+                      },
+                      "is_leaf": true,
+                      "row_count": 1
+                    },
+                    "84": {
+                      "id": "Placed_Other_1_1_84",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "1",
+                        "college_tier": "1",
+                        "resume_score": "84"
+                      },
+                      "is_leaf": true,
+                      "row_count": 1
+                    },
+                    "78": {
+                      "id": "Placed_Other_1_1_78",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "1",
+                        "college_tier": "1",
+                        "resume_score": "78"
+                      },
+                      "is_leaf": true,
+                      "row_count": 1
+                    },
+                    "85": {
+                      "id": "Placed_Other_1_1_85",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "1",
+                        "college_tier": "1",
+                        "resume_score": "85"
+                      },
+                      "is_leaf": true,
+                      "row_count": 1
+                    },
+                    "90": {
+                      "id": "Placed_Other_1_1_90",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "1",
+                        "college_tier": "1",
+                        "resume_score": "90"
+                      },
+                      "is_leaf": true,
+                      "row_count": 1
+                    },
+                    "86": {
+                      "id": "Placed_Other_1_1_86",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "1",
+                        "college_tier": "1",
+                        "resume_score": "86"
+                      },
+                      "is_leaf": true,
+                      "row_count": 1
+                    },
+                    "73": {
+                      "id": "Placed_Other_1_1_73",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "1",
+                        "college_tier": "1",
+                        "resume_score": "73"
+                      },
+                      "is_leaf": true,
+                      "row_count": 1
+                    }
+                  }
+                },
+                "3": {
+                  "id": "Placed_Other_1_3",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Other",
+                    "backlog_history": "1",
+                    "college_tier": "3"
+                  },
+                  "split_column": "offer_count",
+                  "is_leaf": false,
+                  "children": {
+                    "3": {
+                      "id": "Placed_Other_1_3_3",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "1",
+                        "college_tier": "3",
+                        "offer_count": "3"
+                      },
+                      "is_leaf": true,
+                      "row_count": 21
+                    },
+                    "1": {
+                      "id": "Placed_Other_1_3_1",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "1",
+                        "college_tier": "3",
+                        "offer_count": "1"
+                      },
+                      "is_leaf": true,
+                      "row_count": 11
+                    },
+                    "2": {
+                      "id": "Placed_Other_1_3_2",
+                      "path": {
+                        "placement_status": "Placed",
+                        "gender": "Other",
+                        "backlog_history": "1",
+                        "college_tier": "3",
+                        "offer_count": "2"
+                      },
+                      "is_leaf": true,
+                      "row_count": 12
+                    }
+                  }
+                }
+              }
+            },
+            "3": {
+              "id": "Placed_Other_3",
+              "path": {
+                "placement_status": "Placed",
+                "gender": "Other",
+                "backlog_history": "3"
+              },
+              "split_column": "city_tier",
+              "is_leaf": false,
+              "children": {
+                "2": {
+                  "id": "Placed_Other_3_2",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Other",
+                    "backlog_history": "3",
+                    "city_tier": "2"
+                  },
+                  "is_leaf": true,
+                  "row_count": 5
+                },
+                "1": {
+                  "id": "Placed_Other_3_1",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Other",
+                    "backlog_history": "3",
+                    "city_tier": "1"
+                  },
+                  "is_leaf": true,
+                  "row_count": 5
+                },
+                "3": {
+                  "id": "Placed_Other_3_3",
+                  "path": {
+                    "placement_status": "Placed",
+                    "gender": "Other",
+                    "backlog_history": "3",
+                    "city_tier": "3"
+                  },
+                  "is_leaf": true,
+                  "row_count": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Not Placed": {
+      "id": "NotPlaced",
+      "path": {
+        "placement_status": "Not Placed"
+      },
+      "split_column": "company_type",
+      "is_leaf": false,
+      "children": {
+        "nan": {
+          "id": "NotPlaced_nan",
+          "path": {
+            "placement_status": "Not Placed",
+            "company_type": "nan"
+          },
+          "is_leaf": true,
+          "row_count": 0
+        }
+      }
+    }
+  }
+}

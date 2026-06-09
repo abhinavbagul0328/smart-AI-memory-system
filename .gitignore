@@ -1,0 +1,45 @@
+# Compiled C++ files
+*.o
+*.out
+smart_memory_core/smart_memory_api
+benchmarks
+
+# Python files
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+ENV/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Large datasets and archives
+_archive/
+archive/
+project_idea.*
+*.csv
+*.sql
+*.sqlite3
+*.db
+
+# Logs
+*.log
+
+# Docker
+.docker/
+docker-compose.override.yml

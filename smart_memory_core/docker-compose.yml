@@ -1,0 +1,44 @@
+version: '3.8'
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: smart_memory_db
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: secretpassword
+      POSTGRES_DB: smart_memory
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    networks:
+      - smart_memory_net
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U admin -d smart_memory"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build: .
+    container_name: smart_memory_api
+    ports:
+      - "8080:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      - DB_HOST=smart_memory_db
+      - DB_USER=admin
+      - DB_PASS=secretpassword
+      - DB_NAME=smart_memory
+      - DB_PORT=5432
+    networks:
+      - smart_memory_net
+    volumes:
+      - ../survey_results_public.csv:/data/survey_results_public.csv
+
+networks:
+  smart_memory_net:
+
+volumes:
+  pgdata:
